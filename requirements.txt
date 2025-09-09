@@ -1,0 +1,4 @@
+pandas
+numpy
+scikit-learn
+notebook  # إذا كنت تستخدم Jupyter Notebook
